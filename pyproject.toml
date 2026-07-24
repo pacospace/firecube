@@ -30,6 +30,14 @@ dependencies = [
     "opentelemetry-exporter-otlp>=1.37.0",
 ]
 
+[project.urls]
+Homepage = "https://eumetsat.github.io/firecube/"
+"Bug Tracker" = "https://github.com/eumetsat/firecube/issues"
+Documentation = "https://github.com/eumetsat/firecube/blob/main/README.md"
+"Source Code" = "https://github.com/eumetsat/firecube"
+Organization = "https://www.eumetsat.int/"
+"Release Notes" = "https://github.com/eumetsat/firecube/blob/main/CHANGELOG.md"
+
 [project.optional-dependencies]
 obstore = ["obstore>=0.4.0"]
 tensogram = ["tensogram>=0.22.0,<0.23", "tensogram-xarray>=0.22.0,<0.23", "tensogram-zarr>=0.22.0,<0.23"]
